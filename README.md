@@ -7,11 +7,11 @@ This repository introduces the site and is the place to report problems. The sit
 ## What's on the map
 
 - **3,700+ pins in 83 categories**: unique vehicles, Randy's Wish List cars, collectible cards, safes and their codes, weapon variants, stunt jumps, meteorites, stores, salons and tattoo parlours
-- **Search** by name, street, area or alias, with typo tolerance
+- **Search** by name, area or alias, with typo tolerance
 - **Mark as found** to track your progress (saved in your browser)
 - **Share** any pin as a link
 - **Place guides** with directions, nearby locations and real-life counterparts
-- **Region pages** for Vice City, Port Gellhorn, the Leonida Keys and the rest of Leonida
+- **Region pages** such as Vice City, Port Gellhorn and Key Lento, with what is in each
 
 ## Useful pages
 
@@ -22,7 +22,7 @@ This repository introduces the site and is the place to report problems. The sit
 | [Map size](https://gta6gps.com/map/size?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | Leonida compared with GTA V and Red Dead Redemption 2 |
 | [Vice City](https://gta6gps.com/map/regions/vice-city?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | What is in Vice City, by category |
 | [Real-life locations](https://gta6gps.com/map/real-life?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | Florida places that GTA 6 locations are based on |
-| [Randy's Wish List](https://gta6gps.com/map/game/randys-wish-list?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | All the cars Randy buys, with screenshots |
+| [Randy's Wish List](https://gta6gps.com/map/game/randys-wish-list?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | The cars on Randy's list, where to find them, with screenshots |
 | [Unique vehicles](https://gta6gps.com/map/game/unique-vehicles?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | Named vehicles by type, with pictures |
 | [Loadout builder](https://gta6gps.com/loadout?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | Pick a car, guns and an outfit, see the price and the route |
 | [Guides](https://gta6gps.com/guides?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo) | Missions, cheats, heists, money, 100% checklist and more |
@@ -37,7 +37,7 @@ Found a wrong position, a missing location or a typo? Use **Report a problem** o
 
 ## Credits
 
-- Map tiles: [GTADB](https://gtadb.org) (CC BY 4.0)
+- Map art: [GTADB contributors](https://gtadb.org) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - Locations are compiled from community sources and checked against each other; details are on the [About page](https://gta6gps.com/about?utm_source=github&utm_medium=referral&utm_campaign=gta6gps_repo).
 
 GTA6 GPS is a fan project and is not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.
